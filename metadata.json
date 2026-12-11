@@ -1,0 +1,6 @@
+{
+  "name": "Miami Open World: Rau",
+  "description": "3D open-world coastal Miami driving and action sandbox featuring Rau, detailed vehicles with openable parts and interiors, fuel stations, traffic, police chases, and interactive navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
